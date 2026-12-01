@@ -1,0 +1,14 @@
+name: Declencheur
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+        run: |
+          echo "Repository: ${{ github.repository }}"
+      
