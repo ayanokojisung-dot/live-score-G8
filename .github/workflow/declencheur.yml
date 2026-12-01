@@ -11,7 +11,4 @@ jobs:
     steps:
         run: |
           echo "Repository: ${{ github.repository }}"
-          echo "Branch: ${{ github.ref }}"
-          echo "Event Name: ${{ github.event_name }}"
-          echo "Commit Message: ${{ github.event.head_commit.message }}"
       
